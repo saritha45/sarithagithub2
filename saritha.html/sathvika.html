@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>experiment</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: black;
+        }
+
+        .moon {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            top: 80px;
+            left: 70px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, #fdfdfd, #f6f6f6);
+            box-shadow: 0 0 40px white;
+            animation: glow 5s is ease-in-out infinite alternate;
+
+
+        }
+
+        @keyframes glow {
+            from {
+                box-shadow:
+                    0 0 20px 10px rgb(255, 255, 200, 0.4)
+            }
+
+            to {
+                box-shadow: 0 0 50px 20px rgba(26, 21, 21);
+            }
+        }
+
+        .star {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: white;
+            border-radius: 50%;
+            animation: glow 2s infinite alternate;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="moon"></div>
+
+    <div class="star" style="top:50px; left:100px"></div>
+
+    <div class="star" style="top:200px; left:150px"></div>
+
+    <div class="star" style="top:400px; left:300px"></div>
+
+    <div class="star" style="top:600px; left:500px"></div>
+
+    <div class="star" style="top:700px; left:300px"></div>
+
+    <div class="star" style="top:800px; left:600px"></div>
+
+    <div class="star" style="top:500px; left:900px"></div>
+
+    <div class="star" style="top:300px; left:600px"></div>
+
+    <div class="star" style="top:400px; left:700px"></div>
+
+    <div class="star" style="top:500px; left:400px"></div>
+
+    <div class="star" style="top:300px; left:900px"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
